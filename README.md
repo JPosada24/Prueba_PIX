@@ -15,7 +15,8 @@ Realiza conexión a base de datos y realiza inserción de datos organizados sin 
 1. Abrir el proyecto en PIX Studio.
 2. Vertificar que las variables estén configuradas correctamente (rutas, credenciales, etc).
 3. Ejecutar validación de scripts (para corregir errores en caso de que existan)
-4. Ejecutar el bot.
+4. Abrir el script Main.pix. 
+5. Ejecutar el bot.
 
 # Requisitos o dependencias.
 
